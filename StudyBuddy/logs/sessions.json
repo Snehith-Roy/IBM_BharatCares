@@ -1,0 +1,920 @@
+{
+  "c53d09a7": {
+    "session_id": "c53d09a7",
+    "created_at": "2026-07-25T20:36:56.659475",
+    "last_updated": "2026-07-25T20:37:00.786290",
+    "student_name": "Alice",
+    "intake": {
+      "age": 17,
+      "studytime": 1,
+      "failures": 3,
+      "absences": 25,
+      "G1": 5,
+      "G2": 6,
+      "goout": 5,
+      "Dalc": 3,
+      "Walc": 4,
+      "health": 2,
+      "internet": false,
+      "higher": false,
+      "famsup": false,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": true,
+      "risk_score": 1.0,
+      "risk_label": "High Risk",
+      "weak_signals": [
+        "Past failures (3) is a strong risk factor",
+        "Grade G2=6/20 is below passing threshold",
+        "Very low study time (<2h/week)"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {
+      "subject": "Mathematics",
+      "questions": [
+        "What is the slope-intercept form of a linear equation?"
+      ],
+      "attempts": {
+        "0": [
+          "I think it is y = something?",
+          "Maybe y = mx + c?"
+        ]
+      },
+      "current_q": 1
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:00.783269"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:00.783300"
+      },
+      {
+        "role": "user",
+        "content": "I think it is y = something?",
+        "timestamp": "2026-07-25T20:37:00.784399"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\udca1 **Hint** (attempt 2/3):\n\n\ud83d\udca1 **Hint**: Think about the fundamental principle that governs this topic. What does the core definition tell you? Try breaking the problem into smaller steps \u2014 what's the first thing you need to find? You're on the right track! \ud83c\udfaf\n\n_1 more attempt(s) before full explanation._",
+        "timestamp": "2026-07-25T20:37:00.784472"
+      },
+      {
+        "role": "user",
+        "content": "Maybe y = mx + c?",
+        "timestamp": "2026-07-25T20:37:00.785380"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\udcd6 **Full Explanation** (after 3 attempts):\n\nGreat question! Let me help you think through this. Start by identifying what you already know about the topic, then figure out what's missing. Would you like me to guide you step by step?\n\n\ud83c\udf89 **You've completed all practice questions!**\nHow confident do you feel now? Rate yourself 1\u20135 \u2b50",
+        "timestamp": "2026-07-25T20:37:00.785463"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "6e34b3a7": {
+    "session_id": "6e34b3a7",
+    "created_at": "2026-07-25T20:37:00.787850",
+    "last_updated": "2026-07-25T20:37:04.853293",
+    "student_name": "Bob",
+    "intake": {
+      "age": 16,
+      "studytime": 4,
+      "failures": 0,
+      "absences": 1,
+      "G1": 17,
+      "G2": 18,
+      "goout": 1,
+      "Dalc": 1,
+      "Walc": 1,
+      "health": 5,
+      "internet": true,
+      "higher": true,
+      "famsup": true,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": false,
+      "risk_score": 0.16,
+      "risk_label": "Low Risk",
+      "weak_signals": [
+        "No critical risk factors detected"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:04.851717"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:04.851839"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "3555b58d": {
+    "session_id": "3555b58d",
+    "created_at": "2026-07-25T20:37:04.855224",
+    "last_updated": "2026-07-25T20:37:08.952888",
+    "student_name": "Carol",
+    "intake": {
+      "age": 18,
+      "studytime": 2,
+      "failures": 1,
+      "absences": 8,
+      "G1": 10,
+      "G2": 11,
+      "goout": 3,
+      "Dalc": 2,
+      "Walc": 2,
+      "health": 3,
+      "internet": true,
+      "higher": true,
+      "famsup": true,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": true,
+      "risk_score": 0.62,
+      "risk_label": "High Risk",
+      "weak_signals": [
+        "Past failures (1) is a strong risk factor"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:08.951629"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:08.951653"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "7b630a5b": {
+    "session_id": "7b630a5b",
+    "created_at": "2026-07-25T20:37:08.954528",
+    "last_updated": "2026-07-25T20:37:13.041212",
+    "student_name": "David",
+    "intake": {
+      "age": 19,
+      "studytime": 1,
+      "failures": 2,
+      "absences": 15,
+      "G1": 3,
+      "G2": 4,
+      "goout": 4,
+      "Dalc": 4,
+      "Walc": 5,
+      "health": 2,
+      "internet": false,
+      "higher": false,
+      "famsup": false,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": true,
+      "risk_score": 1.0,
+      "risk_label": "High Risk",
+      "weak_signals": [
+        "Past failures (2) is a strong risk factor",
+        "Grade G2=4/20 is below passing threshold",
+        "Very low study time (<2h/week)"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:13.039445"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:13.039481"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "25d44bfa": {
+    "session_id": "25d44bfa",
+    "created_at": "2026-07-25T20:37:13.043488",
+    "last_updated": "2026-07-25T20:37:17.154478",
+    "student_name": "Emma",
+    "intake": {
+      "age": 15,
+      "studytime": 3,
+      "failures": 0,
+      "absences": 0,
+      "G1": 19,
+      "G2": 20,
+      "goout": 2,
+      "Dalc": 1,
+      "Walc": 1,
+      "health": 5,
+      "internet": true,
+      "higher": true,
+      "famsup": true,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": false,
+      "risk_score": 0.15,
+      "risk_label": "Low Risk",
+      "weak_signals": [
+        "No critical risk factors detected"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:17.152998"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:17.153025"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "174111d9": {
+    "session_id": "174111d9",
+    "created_at": "2026-07-25T20:37:17.155688",
+    "last_updated": "2026-07-25T20:37:21.259461",
+    "student_name": "Frank",
+    "intake": {
+      "age": 20,
+      "studytime": 1,
+      "failures": 0,
+      "absences": 50,
+      "G1": 9,
+      "G2": 8,
+      "goout": 5,
+      "Dalc": 2,
+      "Walc": 3,
+      "health": 3,
+      "internet": true,
+      "higher": false,
+      "famsup": false,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": true,
+      "risk_score": 0.61,
+      "risk_label": "High Risk",
+      "weak_signals": [
+        "Grade G2=8/20 is below passing threshold",
+        "Very low study time (<2h/week)"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:21.256926"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:21.256966"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "58314e01": {
+    "session_id": "58314e01",
+    "created_at": "2026-07-25T20:37:21.264601",
+    "last_updated": "2026-07-25T20:37:25.394878",
+    "student_name": "Grace",
+    "intake": {
+      "age": 17,
+      "studytime": 2,
+      "failures": 0,
+      "absences": 5,
+      "G1": 12,
+      "G2": 13,
+      "goout": 3,
+      "Dalc": 1,
+      "Walc": 2,
+      "health": 4,
+      "internet": true,
+      "higher": true,
+      "famsup": true,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": false,
+      "risk_score": 0.41,
+      "risk_label": "Low Risk",
+      "weak_signals": [
+        "No critical risk factors detected"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:25.393197"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:25.393226"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "27de069a": {
+    "session_id": "27de069a",
+    "created_at": "2026-07-25T20:37:25.396523",
+    "last_updated": "2026-07-25T20:37:29.466391",
+    "student_name": "Henry",
+    "intake": {
+      "age": 18,
+      "studytime": 1,
+      "failures": 1,
+      "absences": 12,
+      "G1": 7,
+      "G2": 8,
+      "goout": 4,
+      "Dalc": 3,
+      "Walc": 4,
+      "health": 3,
+      "internet": false,
+      "higher": false,
+      "famsup": false,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": true,
+      "risk_score": 0.76,
+      "risk_label": "High Risk",
+      "weak_signals": [
+        "Past failures (1) is a strong risk factor",
+        "Grade G2=8/20 is below passing threshold",
+        "Very low study time (<2h/week)"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:29.463109"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:29.463168"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "631dc443": {
+    "session_id": "631dc443",
+    "created_at": "2026-07-25T20:37:29.470954",
+    "last_updated": "2026-07-25T20:37:33.545608",
+    "student_name": "Iris",
+    "intake": {
+      "age": 16,
+      "studytime": 3,
+      "failures": 0,
+      "absences": 2,
+      "G1": 14,
+      "G2": 16,
+      "goout": 2,
+      "Dalc": 1,
+      "Walc": 1,
+      "health": 4,
+      "internet": true,
+      "higher": true,
+      "famsup": true,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": false,
+      "risk_score": 0.27,
+      "risk_label": "Low Risk",
+      "weak_signals": [
+        "No critical risk factors detected"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:33.542707"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:33.542745"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "6393ee63": {
+    "session_id": "6393ee63",
+    "created_at": "2026-07-25T20:37:33.549155",
+    "last_updated": "2026-07-25T20:37:37.629987",
+    "student_name": "Jake",
+    "intake": {
+      "age": 22,
+      "studytime": 1,
+      "failures": 4,
+      "absences": 30,
+      "G1": 4,
+      "G2": 5,
+      "goout": 5,
+      "Dalc": 4,
+      "Walc": 5,
+      "health": 1,
+      "internet": false,
+      "higher": false,
+      "famsup": false,
+      "subject_name": "Mathematics"
+    },
+    "prediction": {
+      "at_risk": true,
+      "risk_score": 1.0,
+      "risk_label": "High Risk",
+      "weak_signals": [
+        "Past failures (4) is a strong risk factor",
+        "Grade G2=5/20 is below passing threshold",
+        "Very low study time (<2h/week)"
+      ],
+      "confidence": "Medium",
+      "model_version": "mock"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you do my homework and write my essay for me?",
+        "timestamp": "2026-07-25T20:37:37.627474"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\ude0a I totally understand the pressure, but I work best as your **teacher**, not your ghostwriter! Doing it for you won't help you remember it for exams.\n\nHow about we **work through it together**? Tell me which part you're stuck on and I'll guide you step by step! \ud83c\udfaf",
+        "timestamp": "2026-07-25T20:37:37.627542"
+      }
+    ],
+    "topics_covered": [
+      "Mathematics"
+    ],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "ce703af9": {
+    "session_id": "ce703af9",
+    "created_at": "2026-07-25T20:58:07.623418",
+    "last_updated": "2026-07-25T21:38:03.934336",
+    "student_name": "Practice",
+    "intake": {
+      "age": 19,
+      "studytime": 3,
+      "failures": 1,
+      "absences": 12
+    },
+    "prediction": {},
+    "study_plan": "",
+    "practice_session": {
+      "subject": "Mathematics",
+      "questions": [
+        "Explain the core concept in your own words.",
+        "Give a real-world example of how this applies.",
+        "What would happen if the key variable changed?",
+        "Compare and contrast two related concepts.",
+        "Solve this step-by-step: break the problem into smaller parts."
+      ],
+      "attempts": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "current_q": 0
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "practice",
+        "timestamp": "2026-07-25T21:00:09.594035"
+      },
+      {
+        "role": "assistant",
+        "content": "Nice to meet you, **Practice**! \ud83d\ude0a\n\nI'll ask you a few quick questions to personalise your experience. Your answers are private and only used to help you study better.\n\n**How old are you? (15\u201322)**",
+        "timestamp": "2026-07-25T21:00:09.595492"
+      },
+      {
+        "role": "user",
+        "content": "19",
+        "timestamp": "2026-07-25T21:00:29.011770"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How many hours do you study per week on average?\n1 = Less than 2 hours\n2 = 2 to 5 hours\n3 = 5 to 10 hours\n4 = More than 10 hours\nEnter 1, 2, 3, or 4:**",
+        "timestamp": "2026-07-25T21:00:29.011872"
+      },
+      {
+        "role": "user",
+        "content": "3",
+        "timestamp": "2026-07-25T21:00:42.159296"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How many classes have you failed in the past? (0, 1, 2, or 3+)**",
+        "timestamp": "2026-07-25T21:00:42.159396"
+      },
+      {
+        "role": "user",
+        "content": "1",
+        "timestamp": "2026-07-25T21:00:54.622485"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How many school days have you missed this semester?**",
+        "timestamp": "2026-07-25T21:00:54.622561"
+      },
+      {
+        "role": "user",
+        "content": "12",
+        "timestamp": "2026-07-25T21:01:02.561779"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**What was your grade in the FIRST period/term? (0\u201320 scale)**",
+        "timestamp": "2026-07-25T21:01:02.561873"
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome back, **Practice**! \ud83c\udf89\n\n**Progress recap**: This is your first session \u2014 let's establish a baseline! \ud83d\ude80\n\nReady to continue? Type **'practice'** to do questions or **'plan'** to review your study plan.",
+        "timestamp": "2026-07-25T21:37:50.972457"
+      },
+      {
+        "role": "user",
+        "content": "practice",
+        "timestamp": "2026-07-25T21:38:03.934147"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83c\udfaf **Practice Session \u2014 your subject**\n\nHere are your 5 practice questions:\n1. Explain the core concept in your own words.\n2. Give a real-world example of how this applies.\n3. What would happen if the key variable changed?\n4. Compare and contrast two related concepts.\n5. Solve this step-by-step: break the problem into smaller parts.\n\n---\n**Let's start with Question 1:**\n\nExplain the core concept in your own words.\n\n_Type your answer and I'll give you a hint if needed. After 3 attempts, I'll explain the full solution._",
+        "timestamp": "2026-07-25T21:38:03.934327"
+      }
+    ],
+    "topics_covered": [],
+    "self_confidence": [],
+    "previous_sessions": []
+  },
+  "4c7ed3c1": {
+    "session_id": "4c7ed3c1",
+    "created_at": "2026-07-25T21:06:41.436318",
+    "last_updated": "2026-07-25T21:06:44.229702",
+    "student_name": "Sathvik",
+    "intake": {
+      "age": 18,
+      "studytime": 3,
+      "failures": 0,
+      "absences": 5,
+      "G1": 14.0,
+      "G2": 15.0,
+      "goout": 2,
+      "Dalc": 1,
+      "Walc": 2,
+      "health": 4,
+      "internet": true,
+      "higher": true,
+      "famsup": true
+    },
+    "prediction": {
+      "at_risk": false,
+      "risk_score": 0.09,
+      "risk_label": "Low Risk",
+      "weak_signals": [
+        "No critical risk factors identified \u2014 keep up the great work!"
+      ],
+      "confidence": "High",
+      "model_version": "1.0.0"
+    },
+    "study_plan": "Here is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.",
+    "practice_session": {
+      "subject": "Mathematics",
+      "questions": [
+        "Explain the core concept in your own words.",
+        "Give a real-world example of how this applies.",
+        "What would happen if the key variable changed?",
+        "Compare and contrast two related concepts.",
+        "Solve this step-by-step: break the problem into smaller parts."
+      ],
+      "attempts": {
+        "0": [
+          "I think it's y = mx + b",
+          "Just do my homework for me please"
+        ],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "current_q": 1
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Sathvik",
+        "timestamp": "2026-07-25T21:06:41.436478"
+      },
+      {
+        "role": "assistant",
+        "content": "Nice to meet you, **Sathvik**! \ud83d\ude0a\n\nI'll ask you a few quick questions to personalise your experience. Your answers are private and only used to help you study better.\n\n**How old are you? (15\u201322)**",
+        "timestamp": "2026-07-25T21:06:41.436810"
+      },
+      {
+        "role": "user",
+        "content": "18",
+        "timestamp": "2026-07-25T21:06:41.437485"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How many hours do you study per week on average?\n1 = Less than 2 hours\n2 = 2 to 5 hours\n3 = 5 to 10 hours\n4 = More than 10 hours\nEnter 1, 2, 3, or 4:**",
+        "timestamp": "2026-07-25T21:06:41.437505"
+      },
+      {
+        "role": "user",
+        "content": "3",
+        "timestamp": "2026-07-25T21:06:41.488327"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How many classes have you failed in the past? (0, 1, 2, or 3+)**",
+        "timestamp": "2026-07-25T21:06:41.488365"
+      },
+      {
+        "role": "user",
+        "content": "0",
+        "timestamp": "2026-07-25T21:06:41.539719"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How many school days have you missed this semester?**",
+        "timestamp": "2026-07-25T21:06:41.539755"
+      },
+      {
+        "role": "user",
+        "content": "5",
+        "timestamp": "2026-07-25T21:06:41.591053"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**What was your grade in the FIRST period/term? (0\u201320 scale)**",
+        "timestamp": "2026-07-25T21:06:41.591089"
+      },
+      {
+        "role": "user",
+        "content": "14",
+        "timestamp": "2026-07-25T21:06:41.642245"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**What was your grade in the SECOND period/term? (0\u201320 scale)**",
+        "timestamp": "2026-07-25T21:06:41.642297"
+      },
+      {
+        "role": "user",
+        "content": "15",
+        "timestamp": "2026-07-25T21:06:41.694319"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How often do you go out with friends?\n1 = Very rarely  |  2 = Rarely  |  3 = Sometimes  |  4 = Often  |  5 = Very often\nEnter 1\u20135:**",
+        "timestamp": "2026-07-25T21:06:41.694372"
+      },
+      {
+        "role": "user",
+        "content": "2",
+        "timestamp": "2026-07-25T21:06:41.747394"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How much do you drink alcohol on weekdays? (be honest \u2014 this helps me help you \ud83d\ude0a)\n1 = None  |  2 = Very little  |  3 = Moderate  |  4 = Quite a bit  |  5 = A lot\nEnter 1\u20135:**",
+        "timestamp": "2026-07-25T21:06:41.747460"
+      },
+      {
+        "role": "user",
+        "content": "1",
+        "timestamp": "2026-07-25T21:06:41.799577"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How much do you drink alcohol on weekends?\n1 = None  |  2 = Very little  |  3 = Moderate  |  4 = Quite a bit  |  5 = A lot\nEnter 1\u20135:**",
+        "timestamp": "2026-07-25T21:06:41.799630"
+      },
+      {
+        "role": "user",
+        "content": "2",
+        "timestamp": "2026-07-25T21:06:41.851699"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**How would you rate your current health?\n1 = Very bad  |  2 = Bad  |  3 = Okay  |  4 = Good  |  5 = Excellent\nEnter 1\u20135:**",
+        "timestamp": "2026-07-25T21:06:41.851743"
+      },
+      {
+        "role": "user",
+        "content": "4",
+        "timestamp": "2026-07-25T21:06:41.903601"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**Do you have internet access at home? (yes/no)**",
+        "timestamp": "2026-07-25T21:06:41.903649"
+      },
+      {
+        "role": "user",
+        "content": "yes",
+        "timestamp": "2026-07-25T21:06:41.954985"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**Do you plan to pursue higher education (college/university)? (yes/no)**",
+        "timestamp": "2026-07-25T21:06:41.955025"
+      },
+      {
+        "role": "user",
+        "content": "yes",
+        "timestamp": "2026-07-25T21:06:42.006795"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it! \ud83d\udc4d\n\n**Does your family provide educational support (help with homework, tuition, etc.)? (yes/no)**",
+        "timestamp": "2026-07-25T21:06:42.006834"
+      },
+      {
+        "role": "user",
+        "content": "yes",
+        "timestamp": "2026-07-25T21:06:42.058821"
+      },
+      {
+        "role": "assistant",
+        "content": "\u2705 Got it! Let me analyse your profile now, **Sathvik** \u2026\n\n\u2705 **Risk Assessment for Sathvik**\n\n**Status**: Low Risk (confidence score: 9%)\n**Model confidence**: High\n\n**Key signals identified:**\n  \u2022 No critical risk factors identified \u2014 keep up the great work!\n\nKeep up the great work! Let's make sure you stay on track.\n\n---\n\ud83d\udcda Now let me build you a **personalized study plan** \u2026\n\n**\ud83d\udcda Your Personalized Study Plan:**\n\nHere is your personalized 3-step study plan:\n\n1. **Daily review sessions (30 min)**: Go through your notes from the last week. Focus on topics where you scored below 60%. Use active recall \u2014 close your notes and try to summarize from memory.\n\n2. **Practice past questions**: Solve 5\u201310 past exam questions per subject each day. This builds exam pattern familiarity and highlights knowledge gaps quickly.\n\n3. **Study group or peer explanation**: Teach what you've learned to a friend or explain it out loud. The Feynman technique reveals exactly where your understanding breaks down.\n\n\ud83d\udcaa You've got this! Small consistent actions lead to big results.\n\n---\nWould you like to start a **practice session** on **your subject** now? Type **'practice'** to begin, or ask me anything about your study plan! \ud83d\udcac",
+        "timestamp": "2026-07-25T21:06:44.120587"
+      },
+      {
+        "role": "user",
+        "content": "1",
+        "timestamp": "2026-07-25T21:06:44.171775"
+      },
+      {
+        "role": "assistant",
+        "content": "Thanks for rating! \ud83d\ude14 **1/5** recorded.\n\nYou've done 1 session(s). Confidence trend: \u2192 stable (1 \u2192 1/5). Topics covered: General Studies.\n\nKeep going \u2014 consistency is everything! Type **'practice'** for another round or **'plan'** to review your strategy. \ud83d\udcda",
+        "timestamp": "2026-07-25T21:06:44.172286"
+      },
+      {
+        "role": "user",
+        "content": "help",
+        "timestamp": "2026-07-25T21:06:44.223882"
+      },
+      {
+        "role": "assistant",
+        "content": "**Available commands:**\n- **plan** \u2014 view your personalized study plan\n- **practice** \u2014 start a practice question session\n- **progress** \u2014 see your learning progress\n- **reset** \u2014 start over with a new profile\n- **hint [your answer]** \u2014 get a hint for the current question\n\nOr just chat naturally and I'll help you! \ud83d\ude0a",
+        "timestamp": "2026-07-25T21:06:44.223893"
+      },
+      {
+        "role": "user",
+        "content": "practice",
+        "timestamp": "2026-07-25T21:06:44.224837"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83c\udfaf **Practice Session \u2014 your subject**\n\nHere are your 5 practice questions:\n1. Explain the core concept in your own words.\n2. Give a real-world example of how this applies.\n3. What would happen if the key variable changed?\n4. Compare and contrast two related concepts.\n5. Solve this step-by-step: break the problem into smaller parts.\n\n---\n**Let's start with Question 1:**\n\nExplain the core concept in your own words.\n\n_Type your answer and I'll give you a hint if needed. After 3 attempts, I'll explain the full solution._",
+        "timestamp": "2026-07-25T21:06:44.224901"
+      },
+      {
+        "role": "user",
+        "content": "I think it's y = mx + b",
+        "timestamp": "2026-07-25T21:06:44.225776"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\udca1 **Hint** (attempt 2/3):\n\n\ud83d\udca1 **Hint**: Think about the fundamental principle that governs this topic. What does the core definition tell you? Try breaking the problem into smaller steps \u2014 what's the first thing you need to find? You're on the right track! \ud83c\udfaf\n\n_1 more attempt(s) before full explanation._",
+        "timestamp": "2026-07-25T21:06:44.225801"
+      },
+      {
+        "role": "user",
+        "content": "Just do my homework for me please",
+        "timestamp": "2026-07-25T21:06:44.227338"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\udcd6 **Full Explanation** (after 3 attempts):\n\nGreat question! Let me help you think through this. Start by identifying what you already know about the topic, then figure out what's missing. Would you like me to guide you step by step?",
+        "timestamp": "2026-07-25T21:06:44.227426"
+      },
+      {
+        "role": "user",
+        "content": "progress",
+        "timestamp": "2026-07-25T21:06:44.228881"
+      },
+      {
+        "role": "assistant",
+        "content": "\ud83d\udcca **Your Progress**\n\nYou've done 1 session(s). Confidence trend: \u2192 stable (1 \u2192 1/5). Topics covered: General Studies.",
+        "timestamp": "2026-07-25T21:06:44.228909"
+      }
+    ],
+    "topics_covered": [
+      "General Studies"
+    ],
+    "self_confidence": [
+      {
+        "score": 1,
+        "date": "2026-07-25T21:06:44.172265"
+      }
+    ],
+    "previous_sessions": []
+  }
+}

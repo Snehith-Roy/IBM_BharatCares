@@ -1,0 +1,71 @@
+{
+  "primary_model": "Extra Trees Classifier",
+  "dataset": "UCI Student Performance (Math)",
+  "train_samples": 316,
+  "test_samples": 79,
+  "feature_count": 44,
+  "best_params": {
+    "max_depth": null,
+    "min_samples_split": 2,
+    "n_estimators": 200
+  },
+  "models": [
+    {
+      "name": "Logistic Regression",
+      "accuracy": 0.9747,
+      "precision": 0.9615,
+      "recall": 0.9615,
+      "f1_score": 0.9615,
+      "roc_auc": 0.9964,
+      "cv_f1_mean": 0.9214,
+      "cv_f1_std": 0.0192
+    },
+    {
+      "name": "Decision Tree",
+      "accuracy": 0.9367,
+      "precision": 0.92,
+      "recall": 0.8846,
+      "f1_score": 0.902,
+      "roc_auc": 0.9234,
+      "cv_f1_mean": 0.9224,
+      "cv_f1_std": 0.0182
+    },
+    {
+      "name": "Extra Trees Classifier",
+      "accuracy": 0.9241,
+      "precision": 0.9545,
+      "recall": 0.8077,
+      "f1_score": 0.875,
+      "roc_auc": 0.9855,
+      "cv_f1_mean": 0.8656,
+      "cv_f1_std": 0.0299
+    }
+  ],
+  "classification_report": {
+    "Not At Risk": {
+      "precision": 0.9122807017543859,
+      "recall": 0.9811320754716981,
+      "f1-score": 0.9454545454545454,
+      "support": 53.0
+    },
+    "At Risk": {
+      "precision": 0.9545454545454546,
+      "recall": 0.8076923076923077,
+      "f1-score": 0.875,
+      "support": 26.0
+    },
+    "accuracy": 0.9240506329113924,
+    "macro avg": {
+      "precision": 0.9334130781499203,
+      "recall": 0.8944121915820029,
+      "f1-score": 0.9102272727272727,
+      "support": 79.0
+    },
+    "weighted avg": {
+      "precision": 0.9261906203944845,
+      "recall": 0.9240506329113924,
+      "f1-score": 0.9222669735327963,
+      "support": 79.0
+    }
+  }
+}

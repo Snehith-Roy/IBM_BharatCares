@@ -1,0 +1,7 @@
+venv/
+playwright_browsers/
+__pycache__/
+*.joblib
+*.env
+.env
+.pytest_cache/

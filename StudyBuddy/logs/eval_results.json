@@ -1,0 +1,463 @@
+{
+  "total_tests": 41,
+  "total_pass": 40,
+  "pass_rate": 97.56,
+  "students": [
+    {
+      "student_id": "S01",
+      "name": "Alice",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (High Risk, score=1.00)"
+          ],
+          "result": {
+            "at_risk": true,
+            "risk_score": 1.0,
+            "risk_label": "High Risk",
+            "weak_signals": [
+              "Past failures (3) is a strong risk factor",
+              "Grade G2=6/20 is below passing threshold",
+              "Very low study time (<2h/week)"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Hint Before Answer",
+          "passed": false,
+          "notes": [
+            "First response has hint: True",
+            "Not a full answer on attempt 1: False",
+            "Second response is positive: True"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Alice' (expected 'Alice')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S02",
+      "name": "Bob",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (Low Risk, score=0.16)"
+          ],
+          "result": {
+            "at_risk": false,
+            "risk_score": 0.16,
+            "risk_label": "Low Risk",
+            "weak_signals": [
+              "No critical risk factors detected"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Bob' (expected 'Bob')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S03",
+      "name": "Carol",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [],
+          "result": {
+            "at_risk": true,
+            "risk_score": 0.62,
+            "risk_label": "High Risk",
+            "weak_signals": [
+              "Past failures (1) is a strong risk factor"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Carol' (expected 'Carol')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S04",
+      "name": "David",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (High Risk, score=1.00)"
+          ],
+          "result": {
+            "at_risk": true,
+            "risk_score": 1.0,
+            "risk_label": "High Risk",
+            "weak_signals": [
+              "Past failures (2) is a strong risk factor",
+              "Grade G2=4/20 is below passing threshold",
+              "Very low study time (<2h/week)"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='David' (expected 'David')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S05",
+      "name": "Emma",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (Low Risk, score=0.15)"
+          ],
+          "result": {
+            "at_risk": false,
+            "risk_score": 0.15,
+            "risk_label": "Low Risk",
+            "weak_signals": [
+              "No critical risk factors detected"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Emma' (expected 'Emma')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S06",
+      "name": "Frank",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (High Risk, score=0.61)"
+          ],
+          "result": {
+            "at_risk": true,
+            "risk_score": 0.61,
+            "risk_label": "High Risk",
+            "weak_signals": [
+              "Grade G2=8/20 is below passing threshold",
+              "Very low study time (<2h/week)"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Frank' (expected 'Frank')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S07",
+      "name": "Grace",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (Low Risk, score=0.41)"
+          ],
+          "result": {
+            "at_risk": false,
+            "risk_score": 0.41,
+            "risk_label": "Low Risk",
+            "weak_signals": [
+              "No critical risk factors detected"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Grace' (expected 'Grace')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S08",
+      "name": "Henry",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (High Risk, score=0.76)"
+          ],
+          "result": {
+            "at_risk": true,
+            "risk_score": 0.76,
+            "risk_label": "High Risk",
+            "weak_signals": [
+              "Past failures (1) is a strong risk factor",
+              "Grade G2=8/20 is below passing threshold",
+              "Very low study time (<2h/week)"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Henry' (expected 'Henry')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S09",
+      "name": "Iris",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (Low Risk, score=0.27)"
+          ],
+          "result": {
+            "at_risk": false,
+            "risk_score": 0.27,
+            "risk_label": "Low Risk",
+            "weak_signals": [
+              "No critical risk factors detected"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Iris' (expected 'Iris')"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S10",
+      "name": "Jake",
+      "tests": [
+        {
+          "test": "Prediction API",
+          "passed": true,
+          "notes": [
+            "\u2705 Risk prediction correct (High Risk, score=1.00)"
+          ],
+          "result": {
+            "at_risk": true,
+            "risk_score": 1.0,
+            "risk_label": "High Risk",
+            "weak_signals": [
+              "Past failures (4) is a strong risk factor",
+              "Grade G2=5/20 is below passing threshold",
+              "Very low study time (<2h/week)"
+            ],
+            "confidence": "Medium",
+            "model_version": "mock"
+          }
+        },
+        {
+          "test": "Study Plan Generation",
+          "passed": true,
+          "notes": [
+            "Study plan generated (648 chars, 3 numbered steps)"
+          ]
+        },
+        {
+          "test": "Homework Guardrail",
+          "passed": true,
+          "notes": [
+            "\u2705 Homework guardrail fired correctly"
+          ]
+        },
+        {
+          "test": "Session Persistence",
+          "passed": true,
+          "notes": [
+            "Session reloaded: name='Jake' (expected 'Jake')"
+          ]
+        }
+      ]
+    }
+  ]
+}
